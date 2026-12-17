@@ -28,6 +28,9 @@ button:hover,.btn:hover{transform:translateY(-3px) rotate(-2deg)}
 .ghost{background:#fff;box-shadow:0 5px 0 var(--peri)}
 
 /* nav */
+#sale{display:block;background:var(--plum);color:#fff;text-align:center;padding:9px 14px;font-weight:700;text-decoration:none;font-size:15px}
+#sale b{color:#FFE08A}
+#sale[hidden]{display:none}
 nav{position:sticky;top:0;z-index:40;background:var(--pink);color:var(--plum);border-bottom:3px solid var(--peri)}
 nav .wrap{display:flex;align-items:center;gap:16px;height:68px}
 .logo{display:flex;align-items:center;gap:10px;font-family:Graduate,serif;font-size:19px;text-decoration:none}
@@ -246,6 +249,8 @@ summary{font-weight:600;cursor:pointer}
 <path transform="translate(0,0)" fill="rgb(255,255,255)" d="M 825.242 1590.99 C 853.13 1591.48 853.315 1626.14 852.615 1646.87 C 844.95 1651.66 840.42 1652.29 832.018 1654.88 L 831.017 1655.19 C 823.733 1656.8 816.709 1657.81 809.344 1658.83 C 810.081 1635.35 799.279 1603.77 825.242 1590.99 z"/>
 </symbol></svg>
 
+<a id="sale" href="https://shop.thefreckledelephant.com" target="_blank" rel="noopener" hidden>🎀 Launch week: <b>10% off everything</b>, Dec 18–25. <u>Shop now</u></a>
+<script>(()=>{const n=Date.now(),s=Date.UTC(2026,11,18),e=Date.UTC(2026,11,26),b=document.getElementById('sale');if(n<e){b.hidden=false;if(n<s)b.innerHTML='🎀 Launch week starts Dec 18: <b>10% off everything</b> through Dec 25.'}})()</script>
 <nav><div class="wrap">
   <a class="logo" href="#top"><svg class="el" aria-hidden="true"><use href="#el"/></svg>The Freckled Elephant</a>
   <ul>
