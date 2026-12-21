@@ -6,4 +6,11 @@ function show(c){const on=[...gal.children].filter(li=>!(li.hidden=li.dataset.c!
   gal.scrollLeft=0}
 document.getElementById('colors').addEventListener('change',e=>show(e.target.value));
 show(document.querySelector('#colors input:checked').value);
+// tap a photo to see it full size; without this script the link simply opens the photo
+if(window.HTMLDialogElement){const d=document.createElement('dialog');d.className='zoom';d.setAttribute('aria-label','Photo, full size');
+  d.innerHTML='<button class="btn" type="button">Close</button>';document.body.append(d);let im;
+  gal.addEventListener('click',e=>{const a=e.target.closest('a');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();
+    im=new Image();im.src=a.href;im.alt=a.firstChild.alt;d.append(im);d.showModal();document.documentElement.style.overflow='hidden';
+    const mid=()=>d.scrollTo((d.scrollWidth-d.clientWidth)/2,(d.scrollHeight-d.clientHeight)/2);mid();im.onload=mid});
+  d.addEventListener('click',()=>d.close());d.addEventListener('close',()=>{document.documentElement.style.overflow='';im.remove()})}
 }
