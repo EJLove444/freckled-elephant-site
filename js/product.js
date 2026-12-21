@@ -14,3 +14,5 @@ if(window.HTMLDialogElement){const d=document.createElement('dialog');d.classNam
     const mid=()=>d.scrollTo((d.scrollWidth-d.clientWidth)/2,(d.scrollHeight-d.clientHeight)/2);mid();im.onload=mid});
   d.addEventListener('click',()=>d.close());d.addEventListener('close',()=>{document.documentElement.style.overflow='';im.remove()})}
 }
+// On a phone, keep the buy button in reach once the big one has scrolled away
+{const bar=document.getElementById('buybar'),see=new IntersectionObserver(([e])=>{bar.hidden=e.isIntersecting},{rootMargin:'0px 0px 99999px 0px'});see.observe(document.getElementById('buy'))}
