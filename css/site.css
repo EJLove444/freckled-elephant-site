@@ -73,6 +73,11 @@ h1{font-size:clamp(33px,7vw,92px)}
 .dots i{width:14px;height:14px;border-radius:50%;box-shadow:inset 0 0 0 1px #3a2b2366}
 
 .pink{background:var(--pink)}
+.stripe{background:#1f2b4d;color:#f8f1e1}
+.stripe a,.stripe .sub,.stripe h3{color:inherit}
+.stripe .ph,.stripe .ph .alt{background:#fff}
+.stripe .dots i{box-shadow:0 0 0 1px #f8f1e1}
+.stripe .lead{margin:-8px 0 26px;font-size:19px}
 .pink .ph,.pink .ph .alt{background:#fff}
 .pattern{height:clamp(56px,7vw,96px);background:var(--pink) url(/img/pink-pattern.webp) 50% 50%/clamp(150px,16vw,220px)}
 .set{background:var(--pink);margin-top:64px;padding:clamp(20px,4vw,56px);display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(24px,4vw,64px);align-items:center}
