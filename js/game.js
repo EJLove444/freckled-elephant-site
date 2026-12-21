@@ -2,9 +2,9 @@
 (()=>{
   const $=i=>document.getElementById(i),c=$('gc'),x=c.getContext('2d'),over=$('gOver'),KEY='fe-catch',calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
   const T={f:{k:'f',p:1,c:'#4A382E'},h:{k:'h',p:3,c:'#B4587C'},b:{k:'b',p:5,c:'#7A60B4'},s:{k:'s',p:10,c:'#EDB732'},u:{k:'u',p:0,c:'#97406A'},r:{k:'r',p:0,c:'#74808f'}};
-  const LV=[{name:'sunny meadow',goal:50,speed:1,gap:680,wind:0,mix:[['f',6],['h',3],['b',1.2],['r',2]],prize:'daisy',got:'a flower',tip:'Catch freckles, hearts and bows. Dodge the rain clouds.'},
-    {name:'windy afternoon',goal:90,speed:1.15,gap:600,wind:.055,mix:[['f',5.5],['h',3],['b',1.5],['s',.5],['u',.5],['r',2.8]],prize:'cap',got:'a cap',tip:'Watch the wind. Gold stars are worth 10, and an umbrella stops one rain cloud.'},
-    {name:'starry night',goal:140,speed:1.35,gap:500,wind:.03,mix:[['f',5.5],['h',3],['b',1.8],['s',.9],['u',.5],['r',3.8]],prize:'crown',got:'the crown',tip:'Faster, with a lot more rain. Watch for gold stars.'}];
+  const LV=[{name:'sunny meadow',goal:80,speed:1.35,gap:560,wind:0,mix:[['f',6],['h',3],['b',1.2],['r',3.4]],prize:'daisy',got:'a flower',tip:'Catch freckles, hearts and bows. Dodge the rain clouds.'},
+    {name:'windy afternoon',goal:140,speed:1.55,gap:490,wind:.075,mix:[['f',5.5],['h',3],['b',1.5],['s',.5],['u',.4],['r',4.4]],prize:'cap',got:'a cap',tip:'Watch the wind. Gold stars are worth 10, and an umbrella stops one rain cloud.'},
+    {name:'starry night',goal:200,speed:1.8,gap:420,wind:.045,mix:[['f',5.5],['h',3],['b',1.8],['s',.9],['u',.4],['r',5.2]],prize:'crown',got:'the crown',tip:'Faster, with a lot more rain. Watch for gold stars.'}];
   const CHEER=['First one done. The herd is watching now.','Not even the wind could stop you.'];
   let W=0,H=0,px=0,items=[],pops=[],bits=[],lv=0,pts=0,before=0,lives=3,combo=0,shield=false,run=false,mode='menu',raf=0,el=0,last=0,spawn=0,keys={},shake=0;
   let me={stars:[0,0,0],best:0};
@@ -74,7 +74,7 @@
     const speed=L.speed*(1+el/45000),blow=L.wind*Math.sin(el/1500);
     if(keys.ArrowLeft)px-=dt*.6;if(keys.ArrowRight)px+=dt*.6;
     px=Math.max(30,Math.min(W-30,px));
-    if((spawn-=dt)<0){spawn=Math.max(260,L.gap/(1+el/45000));const k=pick();items.push({t:k,x:20+Math.random()*(W-40),y:-20,r:k.k==='r'?16:10+Math.random()*4,v:(.12+Math.random()*.1)*speed,a:0,s:k.k==='u'?0:(Math.random()-.5)*.004})}
+    if((spawn-=dt)<0){spawn=Math.max(230,L.gap/(1+el/45000));const k=pick();const m=W>600?W*.13:20;items.push({t:k,x:m+Math.random()*(W-m*2),y:-20,r:k.k==='r'?16:10+Math.random()*4,v:(.12+Math.random()*.1)*speed,a:0,s:k.k==='u'?0:(Math.random()-.5)*.004})}
     const fw=Math.min(150,W*.26),head=H-fw*264/400*.75;
     for(const it of items){it.y+=it.v*dt;it.x=Math.max(16,Math.min(W-16,it.x+blow*dt));if(it.t.k!=='r')it.a+=it.s*dt;
       if(it.y>head&&it.y<H-10&&Math.abs(it.x-px)<fw*.45&&!it.done){it.done=1;
