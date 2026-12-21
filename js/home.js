@@ -10,7 +10,7 @@ line.classList.add('in');setTimeout(()=>{line.classList.remove('in');es.forEach(
 let tries=0,done=false;
 const miss=['Nope, just an elephant.','Lovely, but no freckles.','Look for the spots on its back.'];
 line.addEventListener('click',ev=>{const b=ev.target.closest('.e');if(!b||done)return;
-  if(b===lucky){done=true;b.classList.add('yes');msg.innerHTML='You found it. Most people walk right past. <a href="/product/the-herd-boxy-tee/">It comes on a tee.</a>'}
+  if(b===lucky){done=true;b.classList.add('yes');msg.innerHTML='You found it. Most people walk right past. <a href="/play/find-the-freckled-one/">Try the daily puzzle</a>, or <a href="/product/the-herd-boxy-tee/">get it on a tee.</a>'}
   else{b.classList.remove('no');void b.offsetWidth;b.classList.add('no');msg.textContent=miss[Math.min(tries++,2)]}});
 }
 // Outfit quiz

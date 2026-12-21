@@ -174,6 +174,17 @@ summary{font-weight:600;cursor:pointer;padding:14px 0}
 .legend{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:center;margin-top:20px}
 .legend i{display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:8px}
 .after{margin-inline:auto;text-align:center}
+.other{margin-top:14px;font-weight:600}
+.field{position:relative}.field.dark{touch-action:none;cursor:none}.field.dark::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--x) var(--y),#1b132000 58px,#1b1320 96px)}.field.dark .e{cursor:none}
+#dGrid.r2{padding-inline:5%}#dGrid.r2 .e{animation:stroll 1.8s ease-in-out infinite alternate}#dGrid.r2 .e.yes{animation:none}
+@keyframes stroll{from{transform:translateX(calc(var(--d)*-45%))}to{transform:translateX(calc(var(--d)*45%))}}
+.album{margin-top:clamp(56px,8vw,96px)}.album>p{margin-top:12px}#dHerd{display:grid;grid-template-columns:repeat(5,1fr);gap:32px 20px;margin:28px 0}
+#dHerd svg{width:100%;max-width:150px}#dHerd b,#dHerd span{display:block;line-height:1.35;margin-top:6px}#dHerd span{font-size:15px}#dHerd .no svg{color:#e4ded6}#dHerd .no b{font-weight:500;font-size:15px}
+.daily .game{max-width:980px;scroll-margin-top:110px}.field{min-height:min(62vh,440px);display:grid;align-items:center;padding:20px}
+#dGrid{display:grid;grid-template-columns:repeat(var(--w),1fr);gap:10px}#dGrid[hidden]{display:none}
+#dGrid:focus{outline:0}#dGrid .e{padding:6px;min-height:44px;display:grid;place-items:center;touch-action:manipulation}#dGrid .mk{max-width:150px;margin:0}#dGrid .e.yes{color:#5B4694!important}
+.dover{display:grid;justify-items:center;text-align:center;gap:14px}.dover[hidden],.dover [hidden]{display:none}#dPic svg{width:min(190px,45vw)}.dmeet{font-weight:600;font-size:19px}.dmeet:empty{display:none}.dover p{max-width:38ch}.dover .links{justify-content:center;margin-top:6px}.dover h2:focus{outline:0}
+.dsay{min-height:1.6em;margin:14px 18px 0;text-align:center;font-weight:600}
 
 .frank{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;padding-block:clamp(36px,5vw,80px)}
 .frank .btn{margin-top:28px}
@@ -207,7 +218,10 @@ footer .small{grid-column:1/-1}
  .groups{grid-template-columns:1fr 1fr;gap:40px 12px}.groups section>div{gap:28px 12px}.groups .g3,.groups .g4{grid-column:1/-1}.groups .g3>div,.groups .g4>div{grid-template-columns:1fr 1fr}.groups .g3 .tile:first-child{grid-column:1/-1}.groups .g3+.g1{grid-column:1/-1}
  .sub{display:none}.tile h2,.tile h3{font-size:15.5px}
  .opts{grid-template-columns:1fr}.meet{flex-direction:column;align-items:flex-start}.meet img{width:60%}
+ #dHerd{grid-template-columns:1fr 1fr 1fr;gap:24px 14px}
+ #dGrid{grid-template-columns:repeat(var(--n),1fr);gap:4px}#dGrid .e{padding:3px}.field{padding:12px}
  .chips{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad)}.chips a{white-space:nowrap}
 }
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
 @media(max-width:350px){.logo{font-size:11.5px}.logo .mk{width:26px}.top nav a{padding-inline:5px}}
+
