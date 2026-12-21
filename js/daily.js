@@ -14,11 +14,7 @@ const HERD=[['Mabel',2,'bow','Has never once used an alarm clock.'],['Otis',1,'c
  ['Biscuit',3,'bow','Always has a snack. Never shares the good one.'],['Marlow',0,'party','Arrives early, leaves earlier.'],['June',4,'glasses','Is still on chapter one.'],['Fitz',2,'cap','Hums while he thinks. He thinks a lot.'],
  ['Opal',1,'bow','Waves at trains.'],['Rufus',3,'glasses','Lost his glasses. He is wearing them.'],['Tilly',2,'daisy','Picks one flower, then apologizes to the others.'],['Bruno',0,'cap','Gives very long hugs.'],
  ['Hazel',3,'daisy','Has a favorite puddle.'],['Moss',1,'party','Tells the same joke every year. It still works.'],['Birdie',4,'bow','Sings the wrong words with confidence.'],['Sunday',0,'daisy','Is not in a rush, and neither are you.']];
-const WEAR={bow:'<path fill="#E58FB0" d="M286 48 250 24v48zM286 48l36-24v48z"/><circle cx="286" cy="48" r="9" fill="#B4587C"/>',
- daisy:'<g fill="#F2A7C3">'+[0,60,120,180,240,300].map(a=>`<circle cx="${278+17*Math.cos(a*Math.PI/180)}" cy="${46+17*Math.sin(a*Math.PI/180)}" r="11"/>`).join('')+'</g><circle cx="278" cy="46" r="10" fill="#EDB732"/>',
- party:'<path fill="#EDB732" d="M262 56 298-14l38 68q-38-14-74 2z"/><circle cx="298" cy="-12" r="10" fill="#B4587C"/><g fill="#B4587C"><circle cx="292" cy="28" r="5"/><circle cx="312" cy="40" r="5"/></g>',
- cap:'<path fill="#6FA3C7" d="M244 62Q250 14 298 14q48 0 56 46 30 0 42 14-30 6-60-4-46-14-92-8z"/>',
- glasses:'<g fill="none" stroke="#EDB732" stroke-width="7"><circle cx="328" cy="115" r="19"/><path d="M309 112 262 104"/></g>'};
+const WEAR=window.FE_WEAR;
 const portrait=([name,c,w])=>`<svg viewBox="30 -26 400 326" style="color:${COLORS[c]}" role="img" aria-label="${name}"><use href="#mark" x="30" y="36" width="400" height="264"/>${WEAR[w]}</svg>`;
 // copycat elephants with hearts or stripes where the freckles would be
 {const svg=$('mark').ownerSVGElement,mask=$('mp').innerHTML,add=(id,shapes)=>svg.insertAdjacentHTML('beforeend',`<defs><mask id="m-${id}" maskUnits="userSpaceOnUse" x="0" y="0" width="460" height="320">${mask}${shapes}</mask></defs><symbol id="${id}" viewBox="30 36 400 264">${$('mark').innerHTML.replace('url(#m)',`url(#m-${id})`)}</symbol>`);
