@@ -160,7 +160,8 @@ dt{font-weight:700;font-size:20px;line-height:1.3;margin-bottom:6px}
 .pd{display:grid;grid-template-columns:1.35fr 1fr;gap:20px clamp(28px,5vw,80px);padding-block:22px 0;align-items:start}
 .crumb{grid-column:1/-1;font-size:15px}
 .gal{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.gal li{background:var(--shot)}.gal li[hidden]{display:none}
+.gal li{background:var(--shot);position:relative}
+.ai{position:absolute;left:0;bottom:0;background:#fff;color:var(--ink);font-size:13px;font-weight:600;line-height:1.2;padding:6px 9px;pointer-events:none}.gal li[hidden]{display:none}
 .gal li.first,.gal li.only{grid-column:1/-1}
 .gal a{display:block;cursor:zoom-in}.gal img{width:100%}
 .zoom{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#fff;overflow:auto}
