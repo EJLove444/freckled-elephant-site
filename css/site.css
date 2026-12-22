@@ -203,6 +203,12 @@ summary{font-weight:600;cursor:pointer;padding:14px 0}
 .daily .game{max-width:980px;scroll-margin-top:110px}.field{min-height:min(62vh,440px);display:grid;align-items:center;padding:20px}
 #dGrid{display:grid;grid-template-columns:repeat(var(--w),1fr);gap:10px}#dGrid[hidden]{display:none}
 #dGrid:focus{outline:0}#dGrid .e{padding:6px;min-height:44px;display:grid;place-items:center;touch-action:manipulation}#dGrid .mk{max-width:150px;margin:0}#dGrid .e.yes{color:#5B4694!important}
+.sendit{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}.sendit .links{margin-top:2px}.sendit a{font-weight:600}.sendit [hidden]{display:none}
+#mGrid{--c:var(--w);--r:var(--h);display:grid;grid-template-columns:repeat(var(--c),1fr);gap:10px;width:100%;max-width:min(100%,calc((100svh - 270px)*var(--c)/var(--r)));margin:auto}#mGrid[hidden]{display:none}
+.card{aspect-ratio:1;border:0;padding:6px;font:inherit;color:var(--ink);cursor:pointer;background:radial-gradient(circle,#fff9 3px,transparent 3.6px) 0 0/22px 22px #5B4694;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;position:relative;touch-action:manipulation}
+.card.up{background:#fff;box-shadow:inset 0 0 0 2px var(--ink);cursor:default}.card.pair{background:var(--pink);box-shadow:none}.card svg{width:88%;max-width:130px;min-height:0}.card b{font-size:15px;line-height:1.2}
+#mPic svg{width:min(150px,38vw)}#mStars{font-size:34px;line-height:1;letter-spacing:.08em}#mStars:empty{display:none}
+#mLevels{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;width:100%;max-width:640px;margin-top:8px}#mLevels button{border:2px solid var(--ink);background:none;color:inherit;font:inherit;padding:12px 8px;cursor:pointer}#mLevels button:disabled{border-color:var(--line);cursor:default}#mLevels b,#mLevels span{display:block;line-height:1.3}#mLevels span{font-size:15px}#mLevels i{font-style:normal}
 .dover{display:grid;justify-items:center;text-align:center;gap:14px}.dover[hidden],.dover [hidden]{display:none}#dPic svg{width:min(190px,45vw)}.dmeet{font-weight:600;font-size:19px}.dmeet:empty{display:none}.dover p{max-width:38ch}.dover .links{justify-content:center;margin-top:6px}.dover h2:focus{outline:0}
 .dsay{min-height:1.6em;margin:14px 18px 0;text-align:center;font-weight:600}
 
@@ -312,6 +318,8 @@ footer .small{grid-column:1/-1}
  .styles>div,.styles.guides>div{grid-template-columns:1fr;gap:28px}.styles img{aspect-ratio:1}.guides img{aspect-ratio:3/2}.qres{grid-template-columns:1fr}.qpic{max-width:260px}.walls{grid-template-columns:1fr 1fr;gap:28px 14px}
  .catch .overlay{padding:12px;gap:8px}.catch .overlay p{font-size:16px;line-height:1.35}#gPic svg{width:min(150px,36vw)}#gExtra .stars{font-size:36px}.catch .links{gap:8px 20px}.catch .btn{padding:13px 20px}#gLevels{gap:6px}#gLevels button{padding:8px 4px}
  #dHerd{grid-template-columns:1fr 1fr 1fr;gap:24px 14px}
+ .memory .game{scroll-margin-top:66px}
+ #mGrid{--c:var(--n);--r:var(--m);gap:7px;max-width:min(100%,calc((100svh - 262px)*var(--c)/var(--r)))}.card{padding:3px}.card b{font-size:12px}#mLevels{gap:6px}#mLevels button{padding:10px 4px;font-size:15px}#mLevels span{font-size:13px}
  #dGrid{grid-template-columns:repeat(var(--n),1fr);gap:4px}#dGrid .e{padding:3px}.field{padding:12px}
  .chips{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad)}.chips a{white-space:nowrap}
 }

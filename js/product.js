@@ -16,3 +16,7 @@ if(window.HTMLDialogElement){const d=document.createElement('dialog');d.classNam
 }
 // On a phone, keep the buy button in reach once the big one has scrolled away
 {const bar=document.getElementById('buybar'),see=new IntersectionObserver(([e])=>{bar.hidden=e.isIntersecting},{rootMargin:'0px 0px 99999px 0px'});see.observe(document.getElementById('buy'))}
+// Send the page to somebody: the phone's own share sheet, or copy the link on a computer
+{const b=document.getElementById('send');b.hidden=false;b.addEventListener('click',async()=>{const u=document.querySelector('link[rel=canonical]').href,t=document.querySelector('h1').textContent;
+  try{if(navigator.share&&matchMedia('(hover:none)').matches)await navigator.share({title:t,url:u});else{await navigator.clipboard.writeText(u);b.textContent='Link copied'}}
+  catch(e){if(e.name!=='AbortError')b.textContent="Couldn't copy the link"}})}
