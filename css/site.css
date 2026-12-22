@@ -285,6 +285,9 @@ footer .small{grid-column:1/-1}
 .vpics a{display:grid;justify-items:center;padding:12px}.vpics img{grid-area:1/1;width:min(62%,330px);height:auto;box-shadow:0 6px 24px #3a2b2326;rotate:-7deg;translate:-22% 0}.vpics img+img{rotate:5deg;translate:20% 3%}
 .two{display:none}
 @media(min-width:801px){.walls.prints{grid-template-columns:repeat(4,1fr)}}.prints img{height:auto;aspect-ratio:17/22;object-fit:contain;background:#fff;border:1px solid var(--line)}.prints p{margin-top:6px}
+/* Between a tablet and a wide laptop the full menu needs tighter spacing, or the words touch the arrows */
+@media(min-width:1181px) and (max-width:1430px){.top{column-gap:16px}.top>*,.top nav>*{flex-shrink:0}.top nav{gap:0}.top nav>a,.top summary{font-size:16px;padding:10px 7px}.top summary{padding-right:20px}.top summary::after{right:6px}.logo{font-size:17px}.logo .mk{width:40px}.top .btn,.top>a:last-child{white-space:nowrap}}
+@media(min-width:1181px) and (max-width:1250px){.top{column-gap:10px}.top nav>a,.top summary{padding-left:4px;padding-right:4px}.top summary{padding-right:17px}.top summary::after{right:4px}.top .logo{font-size:16px}}
 @media(max-width:1180px){.two{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}.two a{padding:11px 4px;text-align:center;font-weight:600;text-decoration:none}.two a+a{border-left:1px solid var(--line)}.two a:hover{background:var(--blue)}.steps{grid-template-columns:repeat(2,1fr)}
  .js .top{flex-wrap:wrap}.js .mbtn{display:grid;place-items:center;background:none;border:0;color:inherit;padding:8px;cursor:pointer;order:4;width:44px;height:44px}.mbtn:hover{background:var(--blue)}.look{margin-left:auto}
  .js .top nav{display:none}.js .top nav.on,.top nav{display:block;order:9;width:100%;margin:0;max-height:calc(100dvh - 70px);overflow-y:auto;border-top:1px solid var(--line);padding:6px 0 16px}
