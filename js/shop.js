@@ -18,5 +18,5 @@ for(const k of ['q','type','color','in','price','who','sort']){const v=u.get(k);
 form.hidden=false;form.addEventListener('input',()=>apply(true));form.addEventListener('submit',e=>{e.preventDefault();f.q.blur()});
 none.querySelector('button').addEventListener('click',()=>{form.reset();apply(true);f.q.focus()});
 const jump=()=>{if(location.hash==='#find'){form.scrollIntoView({block:'center'});f.q.focus({preventScroll:true})}};
-addEventListener('hashchange',jump);apply();if(document.readyState==='complete')jump();else addEventListener('load',()=>setTimeout(jump,60)); // after the browser's own jump, which takes the cursor away
+addEventListener('hashchange',jump);apply();jump();if(document.readyState!=='complete')addEventListener('load',()=>setTimeout(()=>{if(document.activeElement===document.body)jump()},60)); // at once, then again if the browser's own jump took the cursor away
 }
