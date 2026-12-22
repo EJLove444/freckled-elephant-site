@@ -270,7 +270,7 @@ footer .small{grid-column:1/-1}
 @media print{body.sheet>*{display:none!important}body.sheet>#sheet{display:block!important}#sheet svg{display:block;width:100%;max-height:96vh}}
 .tag{position:absolute;left:0;bottom:0;background:#fff;color:var(--ink);font-size:14px;font-weight:600;line-height:1.2;padding:7px 11px;mix-blend-mode:normal}
 .butter{background:#F4EBC4}.butter .ph,.butter .ph .alt{background:#fff}.butter .tag{background:var(--ink);color:#fff}.butter .lead{margin:-8px 0 28px}.butter .btn{margin-top:36px}
-.types>div{display:grid;grid-template-columns:repeat(6,1fr);gap:28px 16px;margin-top:28px}.types a{text-decoration:none}.types img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--shot)}.types h3{font-size:18px;font-weight:600;margin-top:12px;line-height:1.25}.types h3::first-letter{text-transform:uppercase}.types a:hover h3{text-decoration:underline}
+.types>div{display:grid;grid-template-columns:repeat(4,1fr);gap:32px 20px;margin-top:28px}.types a{text-decoration:none}.types img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--shot)}.types h3{font-size:18px;font-weight:600;margin-top:12px;line-height:1.25}.types h3::first-letter{text-transform:uppercase}.types a:hover h3{text-decoration:underline}
 .tight{padding-top:0}.styles.four>div:not(.sh){display:grid;grid-template-columns:repeat(4,1fr);gap:32px 20px;margin-top:28px}.styles.four .sh{display:flex}.styles.four .sh h2{margin:0;font-size:clamp(28px,4vw,52px);line-height:.95}.styles.four .sh a{text-decoration:underline}.styles.four .sh a:hover h2{text-decoration:none}.styles.four h3{font-size:clamp(20px,1.9vw,28px)}
 .pink .styles img{background:#fff}
 .story{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(28px,6vw,96px);align-items:center}.story .btn{margin-top:28px}
@@ -282,7 +282,8 @@ footer .small{grid-column:1/-1}
 .also{display:flex;flex-wrap:wrap;gap:2px 18px}.also a{display:inline-block;padding:6px 0}
 .lset{margin-top:clamp(56px,7vw,96px)}.lset .small{font-size:15px}
 .groups .g5,.groups .g6,.groups .g7,.groups .g8,.groups .g9{grid-column:1/-1}.groups .g5>div,.groups .g6>div,.groups .g7>div,.groups .g8>div,.groups .g9>div{grid-template-columns:repeat(4,1fr)}
-@media(max-width:1180px){.types>div{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:repeat(2,1fr)}
+.two{display:none}
+@media(max-width:1180px){.two{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}.two a{padding:11px 4px;text-align:center;font-weight:600;text-decoration:none}.two a+a{border-left:1px solid var(--line)}.two a:hover{background:var(--blue)}.steps{grid-template-columns:repeat(2,1fr)}
  .js .top{flex-wrap:wrap}.js .mbtn{display:grid;place-items:center;background:none;border:0;color:inherit;padding:8px;cursor:pointer;order:4;width:44px;height:44px}.mbtn:hover{background:var(--blue)}.look{margin-left:auto}
  .js .top nav{display:none}.js .top nav.on,.top nav{display:block;order:9;width:100%;margin:0;max-height:calc(100dvh - 70px);overflow-y:auto;border-top:1px solid var(--line);padding:6px 0 16px}
  .top nav a,.top summary{padding:12px 4px;font-size:18px;border-bottom:1px solid var(--line)}.top details>div{position:static;border:0;padding:0 0 0 16px}.top details>div a{font-size:17px;padding:10px 4px;border:0}}
@@ -291,7 +292,7 @@ footer .small{grid-column:1/-1}
  .top{flex-wrap:wrap;gap:4px 6px;padding-block:8px}.bag{margin-left:auto;padding:7px 9px;font-size:14px}.logo{font-size:min(15px,3.3vw);gap:5px}.logo .mk{width:26px}.js .mbtn{width:40px;height:40px;padding:8px;order:1;margin-right:-8px}.look{width:36px!important}.top>.look{order:0}.bag{order:0}
  
  .hero{grid-template-columns:1fr}.hero h1{font-size:15.9vw}.htext{padding-block:32px 28px}.htext p{margin:18px 0 20px}
- .hpic{min-height:0;aspect-ratio:1}
+ .hpic{min-height:0;aspect-ratio:1;width:100%} /* without the width, Safari shrinks it to nothing */
  .hero:not(.phero) .hpic{order:-1}.hero:not(.phero) h1{font-size:13.4vw}.hero:not(.phero) .htext{padding-block:22px 28px}.hero:not(.phero) .htext p{margin:12px 0 16px}
  .e:nth-child(n+7){display:none}
  .fstory{grid-template-columns:1fr;gap:0}.fpic{top:var(--bar,0px);background:#fff;z-index:2;padding:8px 0;margin-inline:calc(var(--pad)*-1)}.fpic svg{width:auto;height:24vh;margin:auto}.fpic p{margin-top:2px;font-size:15px}.ftext header{padding-top:20px}.ftext section{min-height:44vh;align-content:start;scroll-margin-top:calc(var(--bar,0px) + 24vh + 56px)}
