@@ -17,6 +17,6 @@ const u=new URLSearchParams(location.search);
 for(const k of ['q','type','color','in','price','who','sort']){const v=u.get(k);if(v&&(k==='q'||[...f[k].options].some(o=>o.value===v)))f[k].value=v}
 form.hidden=false;form.addEventListener('input',()=>apply(true));form.addEventListener('submit',e=>{e.preventDefault();f.q.blur()});
 none.querySelector('button').addEventListener('click',()=>{form.reset();apply(true);f.q.focus()});
-const jump=()=>{if(location.hash==='#find'){form.scrollIntoView({block:'center'});f.q.focus({preventScroll:true})}};
-addEventListener('hashchange',jump);apply();jump();if(document.readyState!=='complete')addEventListener('load',()=>setTimeout(()=>{if(document.activeElement===document.body)jump()},60)); // at once, then again if the browser's own jump took the cursor away
+const jump=()=>{if(location.hash==='#search'){form.scrollIntoView({block:'center'});f.q.focus({preventScroll:true})}};
+addEventListener('hashchange',jump);apply();jump(); // nothing on the page is called #search, so the browser doesn't jump there itself and take the cursor away
 }

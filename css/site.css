@@ -286,6 +286,7 @@ footer .small{grid-column:1/-1}
  
  .hero{grid-template-columns:1fr}.hero h1{font-size:15.9vw}.htext{padding-block:32px 28px}.htext p{margin:18px 0 20px}
  .hpic{min-height:0;aspect-ratio:1}
+ .hero:not(.phero) .hpic{order:-1}.hero:not(.phero) h1{font-size:13.4vw}.hero:not(.phero) .htext{padding-block:22px 28px}.hero:not(.phero) .htext p{margin:12px 0 16px}
  .e:nth-child(n+7){display:none}
  .fstory{grid-template-columns:1fr;gap:0}.fpic{top:var(--bar,0px);background:#fff;z-index:2;padding:8px 0;margin-inline:calc(var(--pad)*-1)}.fpic svg{width:auto;height:24vh;margin:auto}.fpic p{margin-top:2px;font-size:15px}.ftext header{padding-top:20px}.ftext section{min-height:44vh;align-content:start;scroll-margin-top:calc(var(--bar,0px) + 24vh + 56px)}
  .outfit,.split,.pd,.set,.story{grid-template-columns:1fr}.story img{max-width:300px}.split>a{min-height:380px}
